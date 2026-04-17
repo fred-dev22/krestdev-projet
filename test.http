@@ -1,0 +1,9 @@
+POST http://localhost:3000/commandes
+Content-Type: application/json
+
+{
+	"name": "nouvelle commande commande",
+	"price": 100,
+	"picture": "https://cdn.pixabay.com/photo/2017/12/09/08/18/pizza-3007395_960_720.jpg",
+	"description": "derniere commande faite"
+}  
